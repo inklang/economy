@@ -1,0 +1,1 @@
+{"name":"main","chunk":{"code":[5,256,4124,1049111,1048837,2097157,28,1053207,3145733,2097413,4124,1049111,8216],"constants":[{"t":"string","v":"ink.economy loaded!"}],"strings":["print","on_balance","player","eco_balance"],"functions":[],"classes":[],"functionDefaults":[],"functionUpvalues":{},"spillSlotCount":0,"cstTable":[]},"configDefinitions":{}}

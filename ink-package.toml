@@ -1,0 +1,14 @@
+dependencies = { }
+
+[package]
+name = "ink.economy"
+version = "0.1.0"
+main = "mod"
+
+[grammar]
+entry = "src/grammar.ts"
+output = "dist/grammar.ir.json"
+
+[runtime]
+jar = "runtime/build/libs/ink.economy-0.1.0.jar"
+entry = "ink.economy.InkEconomyRuntime"
